@@ -78,8 +78,8 @@ print_digits:
     ret
 
 ; Compilation and Execution:
-; nasm -f elf64 add_15_to_25.asm -o add_15_to_25.o
-; ld add_15_to_25.o -o add_15_to_25
-; ./add_15_to_25
+;nasm -f elf64 add_15_to_25.asm -o add_15_to_25.o
+;ld add_15_to_25.o -o add_15_to_25
+;./add_15_to_25
 ;
 ; Output: Sum from 15 to 25 = 220
